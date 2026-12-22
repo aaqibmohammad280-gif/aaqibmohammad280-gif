@@ -46,7 +46,7 @@ I’m exploring **end-to-end machine learning workflows** and looking for opport
 
 ## Let’s connect
 
-[GitHub](https://github.com/aaqibmohammad280-gif)  · [Email](mailto:aaqibmohammad280@gmail.com)
+[GitHub](https://github.com/aaqibmohammad280-gif) · [LinkedIn](https://www.linkedin.com/in/mohammad-aaqib-magray-3a8228360) · [Email](mailto:aaqibmohammad280@gmail.com)
 
 ---
 
