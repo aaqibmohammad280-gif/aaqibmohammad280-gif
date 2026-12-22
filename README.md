@@ -28,12 +28,13 @@
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[Olympic Data Analysis](https://github.com/aaqibmohammad280-gif/OlympicAnalysis-1)** | Performed exploratory data analysis on historical Olympic datasets to uncover medal tallies, country performance, athlete demographics, and sport-wise trends over time. | `Python` `Pandas` `Matplotlib` `Seaborn` `Streamlit` |
+| **[WhatsApp Chat Analyzer](https://github.com/aaqibmohammad280-gif/whatsap-chat-analyzer)** | Converted raw chat exports into structured datasets to uncover user activity trends, engagement metrics, and media behavior. | `Python` `Pandas` `Matplotlib` `Seaborn` |
 | **[IMDb Sentiment Analysis](https://github.com/aaqibmohammad280-gif/Sentiment_Analysis_Imdb1.)** | Built an end-to-end deep learning NLP pipeline to classify IMDb movie reviews as positive or negative (90% test accuracy), deployed as an interactive web app for real-time predictions. | `Python` `TensorFlow` `Keras` `NLP` `Streamlit` |
 | **[Bank Credit Score Anlysis](https://github.com/aaqibmohammad280-gif/bank-goodcredit-credit-risk-webapp)** | Analyzed customer financial profiles to predict creditworthiness and deployed an interactive risk-assessment web app. | `Python` `SQL` `Scikit-Learn` `Streamlit` |
 | **[Email Spam Detector](https://github.com/aaqibmohammad280-gif/email_spam_detector)** | Built an NLP text classification model to detect and filter spam messages with high accuracy. | `Python` `NLP` `Scikit-Learn` |
 | **[Mobile Price Prediction App](https://github.com/aaqibmohammad280-gif/MOBILE_PRICE_PREDICTION_APP)** | Developed a supervised regression/classification web app to estimate smartphone price ranges from hardware specs. | `Python` `Machine Learning` `Streamlit` |
 | **[Movie Recommendation App](https://github.com/aaqibmohammad280-gif/movie-recommendation-app)** | Built a content-based and similarity-driven recommendation engine to suggest movies tailored to user preferences. | `Python` `Pandas` `Scikit-Learn` |
-| **[WhatsApp Chat Analyzer](https://github.com/aaqibmohammad280-gif/whatsap-chat-analyzer)** | Converted raw chat exports into structured datasets to uncover user activity trends, engagement metrics, and media behavior. | `Python` `Pandas` `Matplotlib` `Seaborn` |
+
 
 **Additional Predictive Analytics Work:**
 - **Healthcare Disease Detection:** Predictive classification models for dermatology, heart disease, and diabetes screening.
